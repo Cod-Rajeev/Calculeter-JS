@@ -1,0 +1,48 @@
+
+.text-center {
+    text-align: center;
+  }
+  
+  .margin-auto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .button {
+    padding: 20px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .row{
+    margin: 8px 0;
+  }
+  
+  .row input{
+    padding: 7px 0px;
+    border: 3px solid black;
+    border-radius: 5px;
+    font-size: 20px;
+  }
+  .clear{
+    width: 35vh;
+    height: 5vh;
+    margin-left: 1vh;
+  }
+
+
+  /* #target {
+    position: absolute;
+    left: 700px;
+    background-color: aqua;
+    border: none;
+    width: 90px;
+    border-radius: 10px;
+    font-size: 25px;
+    padding: 8px;
+    cursor: pointer;
+    transform: top 0.5s, left 0.5s;
+} */
